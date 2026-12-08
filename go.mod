@@ -2,7 +2,7 @@ module github.com/giantswarm/operatorkit/v7
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/getsentry/sentry-go v0.50.0
