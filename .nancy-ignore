@@ -1,4 +1,2 @@
-CVE-2026-81870 until=2026-11-27 # go.opentelemetry.io/otel@v1.44.0 since=2026-10-28
-CVE-2026-84303 until=2026-11-27 # google.golang.org/grpc@v1.82.1 since=2026-10-28
-CVE-2026-84304 until=2026-11-27 # google.golang.org/grpc@v1.82.1 since=2026-10-28
-CVE-2026-84445 until=2026-11-27 # google.golang.org/grpc@v1.82.1 since=2026-10-28
+CVE-2026-124275 until=2027-01-15 # k8s.io/client-go@v0.37.2 since=2026-12-16
+CVE-2026-126533 until=2027-01-15 # k8s.io/client-go@v0.37.2 since=2026-12-16
