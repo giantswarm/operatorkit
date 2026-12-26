@@ -86,4 +86,4 @@ require (
 	sigs.k8s.io/structured-merge-diff/v6 v6.4.2 // indirect
 )
 
-replace github.com/gin-gonic/gin => github.com/gin-gonic/gin v1.12.0
+replace github.com/gin-gonic/gin => github.com/gin-gonic/gin v1.13.0
